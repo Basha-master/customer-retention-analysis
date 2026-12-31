@@ -24,3 +24,6 @@ No cost data, partial cancellations are not netted off, and rows without a Custo
 
 ## Run
 Download the dataset, then run step2.py to step5.py in order.
+[Download the dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
+
+Install: `pip install pandas openpyxl matplotlib`
